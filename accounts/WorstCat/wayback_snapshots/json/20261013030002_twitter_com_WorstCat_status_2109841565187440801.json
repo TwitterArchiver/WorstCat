@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2109837746340868100",
+    "created_at": "2026-10-13T03:00:02.000Z",
+    "display_text_range": [
+      12,
+      99
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T04:00:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109841565187440801"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2047454675230769152",
+          "start": 0,
+          "username": "rurika2006"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109841565187440801",
+    "in_reply_to_user_id": "2047454675230769152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109837746340868100",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rurika2006 抱抱琉璃花不怕不怕~教你两个办法，感觉快惊恐的时候和朋友打电话，尽量转移注意力。还有就是478呼吸法，吸气4秒屏住7秒慢慢呼气8秒，重复几次，不用严格遵守时间，就会慢慢缓和的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2109837746340868100",
+        "created_at": "2026-10-13T03:00:02.000Z",
+        "display_text_range": [
+          12,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T04:00:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109841565187440801"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2047454675230769152",
+              "start": 0,
+              "username": "rurika2006"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109841565187440801",
+        "in_reply_to_user_id": "2047454675230769152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109837746340868100",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rurika2006 抱抱琉璃花不怕不怕~教你两个办法，感觉快惊恐的时候和朋友打电话，尽量转移注意力。还有就是478呼吸法，吸气4秒屏住7秒慢慢呼气8秒，重复几次，不用严格遵守时间，就会慢慢缓和的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047454675230769152",
+        "conversation_id": "2109837746340868100",
+        "created_at": "2026-10-13T02:44:52.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T03:44:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109837746340868100"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109837746340868100",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 19,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我似乎要惊恐发作了..."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2109841565187440801",
+        "name": "坏猫",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3175,
+          "following_count": 169,
+          "like_count": 23650,
+          "listed_count": 6,
+          "media_count": 350,
+          "tweet_count": 3074
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-23T23:16:59.000Z",
+        "description": "流されながら 揺れながら\n06｜双相｜🈹👋｜\n嘴笨但我很好相处qwq欢迎互fo\n防炸号@rurikashirakawa",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 59,
+                "start": 43,
+                "username": "rurikashirakawa"
+              }
+            ]
+          }
+        },
+        "id": "2047454675230769152",
+        "is_identity_verified": false,
+        "location": "utc-5",
+        "most_recent_tweet_id": "2109838568961323404",
+        "name": "琉璃花",
+        "pinned_tweet_id": "2106050157662056627",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047454675230769152/1791389812",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101841146292944896/1vpXJXT-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 214,
+          "following_count": 307,
+          "like_count": 6210,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 1316
+        },
+        "url": "",
+        "username": "rurika2006",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

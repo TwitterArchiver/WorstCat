@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2111747744809255066",
+    "created_at": "2026-10-18T10:04:16.000Z",
+    "display_text_range": [
+      17,
+      171
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T11:04:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111760267084534205"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1811393690008756225",
+          "start": 0,
+          "username": "_korekuni_ryuji"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111760267084534205",
+    "in_reply_to_user_id": "1811393690008756225",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111747744809255066",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_korekuni_ryuji 摸摸物语宝宝，你完全不用道歉，有问题的不是你，是被评论的人太傲慢，看把它们惯的，不想被评论可以关闭呀，什么鬼毛病，很多推文都评论一大堆也没见出来bb，管它呢，评论了爱看不看爱ban就ban，谁要是欺负了你记得喊我呀，帮你去骂死它，谁也不准欺负善良可爱的物语，守护物语宝宝ε٩(๑&gt; ₃ &lt;)۶ з"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2111747744809255066",
+        "created_at": "2026-10-18T10:04:16.000Z",
+        "display_text_range": [
+          17,
+          171
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T11:04:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111760267084534205"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1811393690008756225",
+              "start": 0,
+              "username": "_korekuni_ryuji"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111760267084534205",
+        "in_reply_to_user_id": "1811393690008756225",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111747744809255066",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_korekuni_ryuji 摸摸物语宝宝，你完全不用道歉，有问题的不是你，是被评论的人太傲慢，看把它们惯的，不想被评论可以关闭呀，什么鬼毛病，很多推文都评论一大堆也没见出来bb，管它呢，评论了爱看不看爱ban就ban，谁要是欺负了你记得喊我呀，帮你去骂死它，谁也不准欺负善良可爱的物语，守护物语宝宝ε٩(๑&gt; ₃ &lt;)۶ з"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1811393690008756225",
+        "conversation_id": "2111747744809255066",
+        "created_at": "2026-10-18T09:14:31.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T10:14:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111747744809255066"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111747744809255066",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 65,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "ごめんなさい……見知らぬ日本人にメッセージを送るのは非常に失礼な行為だとは全く知りませんでした……自分の間違いを深く認識しました……以前私のコメントを受けた方々……本当にごめんなさい！ಥ﹏ಥ\n（土下座）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2111760267084534205",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3212,
+          "following_count": 221,
+          "like_count": 25814,
+          "listed_count": 6,
+          "media_count": 353,
+          "tweet_count": 3138
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-11T13:34:50.000Z",
+        "description": "我是物语，接线下为赎回女儿和活着\n前世:@Mikatsuki_iryu  漏回fo请私信\n地雷系/重力系/病娇全肯定bot\n🚪68纯绿！看情况回，线下/黄门槛请私聊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 20,
+                "username": "Mikatsuki_iryu"
+              }
+            ]
+          }
+        },
+        "id": "1811393690008756225",
+        "is_identity_verified": false,
+        "location": "Kasukabe-shi, Saitama",
+        "most_recent_tweet_id": "2111757525771329903",
+        "name": "♪物语咏叹调♪🐈‍⬛",
+        "pinned_tweet_id": "2105995622876881388",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1811393690008756225/1791723505",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110291353209085952/SWlevsMc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 427,
+          "following_count": 252,
+          "like_count": 2636,
+          "listed_count": 0,
+          "media_count": 158,
+          "tweet_count": 2206
+        },
+        "url": "",
+        "username": "_korekuni_ryuji",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2119458507435159907",
+    "created_at": "2026-11-08T15:54:20.000Z",
+    "display_text_range": [
+      0,
+      141
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T16:54:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119458507435159907"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2119458507435159907",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "昨晚猫猫和主人吃的某t开头的中式汉堡套餐，吃了贼烧心，快要了猫命了，在奥施康定强力止泻的药效下，今天都腹泻了4次了🥺\n这个店的宗旨是：先把规矩立住，路才能越走越宽，明天怎么办？先做，不怕亏钱吗？怕，更怕账本不清，剩下怎么办？留下，人不能有良心，规矩不能坏，吃了才烧心，材料都是隔天的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2119458507435159907",
+        "created_at": "2026-11-08T15:54:20.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T16:54:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119458507435159907"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119458507435159907",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "昨晚猫猫和主人吃的某t开头的中式汉堡套餐，吃了贼烧心，快要了猫命了，在奥施康定强力止泻的药效下，今天都腹泻了4次了🥺\n这个店的宗旨是：先把规矩立住，路才能越走越宽，明天怎么办？先做，不怕亏钱吗？怕，更怕账本不清，剩下怎么办？留下，人不能有良心，规矩不能坏，吃了才烧心，材料都是隔天的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2119458507435159907",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3511,
+          "following_count": 324,
+          "like_count": 31341,
+          "listed_count": 5,
+          "media_count": 378,
+          "tweet_count": 3512
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

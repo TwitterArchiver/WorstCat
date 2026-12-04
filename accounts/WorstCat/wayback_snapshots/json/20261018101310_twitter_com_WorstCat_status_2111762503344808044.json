@@ -1,0 +1,396 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2111630368042320298",
+    "created_at": "2026-10-18T10:13:10.000Z",
+    "display_text_range": [
+      15,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T11:13:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111762503344808044"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "190728694",
+          "start": 0,
+          "username": "jasonrowstron"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111762503344808044",
+    "in_reply_to_user_id": "190728694",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111630368042320298",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jasonrowstron 什么逆天玩意笑死猫了，整两号改个昵称头像自己对话，然后一边看你关注的那些gay圈壮汉把你爽的戳弄胯下的东西很好玩是吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111630350036197377",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU4EnY7XYAEwc1i.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111630349650255872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU4EnXfWYAAEGVZ.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111630349650305024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU4EnXfXIAAJNo_.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111630350040350720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU4EnY8WwAA6UWm.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2111630368042320298",
+        "created_at": "2026-10-18T10:13:10.000Z",
+        "display_text_range": [
+          15,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T11:13:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111762503344808044"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "190728694",
+              "start": 0,
+              "username": "jasonrowstron"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111762503344808044",
+        "in_reply_to_user_id": "190728694",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111630368042320298",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jasonrowstron 什么逆天玩意笑死猫了，整两号改个昵称头像自己对话，然后一边看你关注的那些gay圈壮汉把你爽的戳弄胯下的东西很好玩是吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111630350036197377",
+            "3_2111630349650255872",
+            "3_2111630349650305024",
+            "3_2111630350040350720"
+          ]
+        },
+        "author_id": "190728694",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111630368042320298",
+        "created_at": "2026-10-18T01:28:06.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T02:28:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111630368042320298"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 73,
+              "start": 70,
+              "tag": "辱骂"
+            },
+            {
+              "end": 77,
+              "start": 74,
+              "tag": "丧志"
+            },
+            {
+              "end": 81,
+              "start": 78,
+              "tag": "洗脑"
+            },
+            {
+              "end": 85,
+              "start": 82,
+              "tag": "自毁"
+            },
+            {
+              "end": 92,
+              "start": 87,
+              "tag": "精神控制"
+            },
+            {
+              "end": 96,
+              "start": 93,
+              "tag": "母猪"
+            },
+            {
+              "end": 100,
+              "start": 97,
+              "tag": "母狗"
+            },
+            {
+              "end": 105,
+              "start": 101,
+              "tag": "反差婊"
+            },
+            {
+              "end": 109,
+              "start": 106,
+              "tag": "母人"
+            },
+            {
+              "end": 113,
+              "start": 110,
+              "tag": "母蛆"
+            },
+            {
+              "end": 118,
+              "start": 115,
+              "tag": "母畜"
+            },
+            {
+              "end": 123,
+              "start": 119,
+              "tag": "肉便器"
+            },
+            {
+              "end": 127,
+              "start": 124,
+              "tag": "母驴"
+            },
+            {
+              "end": 132,
+              "start": 129,
+              "tag": "死妈"
+            },
+            {
+              "end": 136,
+              "start": 133,
+              "tag": "社死"
+            },
+            {
+              "end": 140,
+              "start": 137,
+              "tag": "杂种"
+            },
+            {
+              "end": 144,
+              "start": 141,
+              "tag": "社死"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dzMJkpex99",
+              "end": 168,
+              "expanded_url": "https://x.com/jasonrowstron/status/2111630368042320298/photo/1",
+              "media_key": "3_2111630350036197377",
+              "start": 145,
+              "url": "https://t.co/dzMJkpex99"
+            },
+            {
+              "display_url": "pic.x.com/dzMJkpex99",
+              "end": 168,
+              "expanded_url": "https://x.com/jasonrowstron/status/2111630368042320298/photo/1",
+              "media_key": "3_2111630349650255872",
+              "start": 145,
+              "url": "https://t.co/dzMJkpex99"
+            },
+            {
+              "display_url": "pic.x.com/dzMJkpex99",
+              "end": 168,
+              "expanded_url": "https://x.com/jasonrowstron/status/2111630368042320298/photo/1",
+              "media_key": "3_2111630349650305024",
+              "start": 145,
+              "url": "https://t.co/dzMJkpex99"
+            },
+            {
+              "display_url": "pic.x.com/dzMJkpex99",
+              "end": 168,
+              "expanded_url": "https://x.com/jasonrowstron/status/2111630368042320298/photo/1",
+              "media_key": "3_2111630350040350720",
+              "start": 145,
+              "url": "https://t.co/dzMJkpex99"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111630368042320298",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111630350036197377"
+          },
+          {
+            "media_key": "3_2111630349650255872"
+          },
+          {
+            "media_key": "3_2111630349650305024"
+          },
+          {
+            "media_key": "3_2111630350040350720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 3474,
+          "like_count": 15,
+          "quote_count": 2,
+          "reply_count": 46,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "傻逼母猪看完男爹的推文差点高潮，来找爷磕头犯贱抠屄，被男爹五分钟玩到丧志喷卵 ，想和她一样加我主页q，自己滚来犯贱 ，3 2 1 喷卵！！！#辱骂 #丧志 #洗脑 #自毁  #精神控制 #母猪 #母狗 #反差婊 #母人 #母蛆  #母畜 #肉便器 #母驴  #死妈 #社死 #杂种 #社死 https://t.co/dzMJkpex99"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2111762503344808044",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3212,
+          "following_count": 221,
+          "like_count": 25831,
+          "listed_count": 6,
+          "media_count": 353,
+          "tweet_count": 3140
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-09-14T17:58:34.000Z",
+        "description": "傻逼母猪的亲爹 擅长让傻逼母人喷卵高潮 越贱的母畜在我这里越爽 \nq：2205715166\n备用：3616802754",
+        "id": "190728694",
+        "is_identity_verified": false,
+        "location": "waslgrave",
+        "most_recent_tweet_id": "2111728552127402272",
+        "name": "落尘",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/190728694/1791864144",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109857209706217473/tiNb0ifw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 680,
+          "following_count": 81,
+          "like_count": 11,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 16
+        },
+        "url": "",
+        "username": "jasonrowstron",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

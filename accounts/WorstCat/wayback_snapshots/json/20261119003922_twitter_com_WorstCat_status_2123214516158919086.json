@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2118203140352975276",
+    "created_at": "2026-11-19T00:39:22.000Z",
+    "display_text_range": [
+      21,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T01:39:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123214516158919086"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2044052419932209152",
+          "start": 0,
+          "username": "philo49627"
+        },
+        {
+          "end": 20,
+          "id": "1803701156792680448",
+          "start": 12,
+          "username": "lxc1780"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123214516158919086",
+    "in_reply_to_user_id": "2044052419932209152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122593597543632962",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@philo49627 @lxc1780 各种检查都做啦，dr ct 核磁 b超 肌电图 生化大全套 免疫大全套 基因检测 骨密度还有各种检查一大堆"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2118203140352975276",
+        "created_at": "2026-11-19T00:39:22.000Z",
+        "display_text_range": [
+          21,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T01:39:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123214516158919086"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2044052419932209152",
+              "start": 0,
+              "username": "philo49627"
+            },
+            {
+              "end": 20,
+              "id": "1803701156792680448",
+              "start": 12,
+              "username": "lxc1780"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123214516158919086",
+        "in_reply_to_user_id": "2044052419932209152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122593597543632962",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@philo49627 @lxc1780 各种检查都做啦，dr ct 核磁 b超 肌电图 生化大全套 免疫大全套 基因检测 骨密度还有各种检查一大堆"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2044052419932209152",
+        "conversation_id": "2118203140352975276",
+        "created_at": "2026-11-17T07:32:04.000Z",
+        "display_text_range": [
+          19,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T08:32:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122593597543632962"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "467659726",
+              "start": 0,
+              "username": "WorstCat"
+            },
+            {
+              "end": 18,
+              "id": "1803701156792680448",
+              "start": 10,
+              "username": "lxc1780"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122593597543632962",
+        "in_reply_to_user_id": "467659726",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 19,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118205826863349853",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@WorstCat @lxc1780 您这些病症医生有做哪些检查吗，比如说有没有拍片之类的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2123214516158919086",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3774,
+          "following_count": 327,
+          "like_count": 32002,
+          "listed_count": 5,
+          "media_count": 394,
+          "tweet_count": 3682
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T13:57:39.000Z",
+        "description": "2012.04.22 山东小伙 然后呢，我的浮木不要了我 我的前途无疑是灰暗的 空悲切，，，",
+        "id": "2044052419932209152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123036254287835146",
+        "name": "NPC.#绪",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109198504698802176/Xnp0iJ_c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 91,
+          "following_count": 227,
+          "like_count": 157,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 107
+        },
+        "url": "",
+        "username": "philo49627",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-20T08:07:30.000Z",
+        "description": "男",
+        "id": "1803701156792680448",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123094871796023445",
+        "name": "清和",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113942094029131776/Amb_av3e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 120,
+          "following_count": 147,
+          "like_count": 1773,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 738
+        },
+        "url": "",
+        "username": "lxc1780",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

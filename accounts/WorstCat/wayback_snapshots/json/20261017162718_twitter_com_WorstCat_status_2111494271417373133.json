@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2111485676403482995",
+    "created_at": "2026-10-17T16:27:18.000Z",
+    "display_text_range": [
+      13,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T17:27:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111494271417373133"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1781745564738281472",
+          "start": 0,
+          "username": "Stolly21_TG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111494271417373133",
+    "in_reply_to_user_id": "1781745564738281472",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111493040905081128",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Stolly21_TG 为了还没有到了美味，让闺蜜过来陪陪你好吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3168,
+        "media_key": "3_2111493015311380480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU2HtdNacAA31HS.jpg",
+        "width": 1440
+      },
+      {
+        "height": 3168,
+        "media_key": "3_2111493023054151680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU2Ht6DbwAAgrK2.jpg",
+        "width": 1440
+      },
+      {
+        "height": 3168,
+        "media_key": "3_2111493029207085056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU2HuQ-aEAAZeaG.jpg",
+        "width": 1440
+      },
+      {
+        "height": 3168,
+        "media_key": "3_2111493035020484608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU2HumobgAAQANp.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2111485676403482995",
+        "created_at": "2026-10-17T16:27:18.000Z",
+        "display_text_range": [
+          13,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:27:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111494271417373133"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1781745564738281472",
+              "start": 0,
+              "username": "Stolly21_TG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111494271417373133",
+        "in_reply_to_user_id": "1781745564738281472",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111493040905081128",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Stolly21_TG 为了还没有到了美味，让闺蜜过来陪陪你好吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111493015311380480",
+            "3_2111493023054151680",
+            "3_2111493029207085056",
+            "3_2111493035020484608"
+          ]
+        },
+        "author_id": "1781745564738281472",
+        "conversation_id": "2111485676403482995",
+        "created_at": "2026-10-17T16:22:25.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:22:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111493040905081128"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aqpnUChwIG",
+              "end": 94,
+              "expanded_url": "https://x.com/Stolly21_TG/status/2111493040905081128/photo/1",
+              "media_key": "3_2111493015311380480",
+              "start": 71,
+              "url": "https://t.co/aqpnUChwIG"
+            },
+            {
+              "display_url": "pic.x.com/aqpnUChwIG",
+              "end": 94,
+              "expanded_url": "https://x.com/Stolly21_TG/status/2111493040905081128/photo/1",
+              "media_key": "3_2111493023054151680",
+              "start": 71,
+              "url": "https://t.co/aqpnUChwIG"
+            },
+            {
+              "display_url": "pic.x.com/aqpnUChwIG",
+              "end": 94,
+              "expanded_url": "https://x.com/Stolly21_TG/status/2111493040905081128/photo/1",
+              "media_key": "3_2111493029207085056",
+              "start": 71,
+              "url": "https://t.co/aqpnUChwIG"
+            },
+            {
+              "display_url": "pic.x.com/aqpnUChwIG",
+              "end": 94,
+              "expanded_url": "https://x.com/Stolly21_TG/status/2111493040905081128/photo/1",
+              "media_key": "3_2111493035020484608",
+              "start": 71,
+              "url": "https://t.co/aqpnUChwIG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111493040905081128",
+        "in_reply_to_user_id": "1781745564738281472",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111493015311380480"
+          },
+          {
+            "media_key": "3_2111493023054151680"
+          },
+          {
+            "media_key": "3_2111493029207085056"
+          },
+          {
+            "media_key": "3_2111493035020484608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111485676403482995",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "很懦弱的想结束现生的一切呢 但是我剩下的RC还没到货 我明明那么想吃棉花糖的。还有雪花糖汐流也买了很多~还让我闺蜜担心了 我真是个完蛋玩意。 https://t.co/aqpnUChwIG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2111494271417373133",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3207,
+          "following_count": 220,
+          "like_count": 25470,
+          "listed_count": 6,
+          "media_count": 353,
+          "tweet_count": 3132
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-20T18:03:50.000Z",
+        "description": "另一个我：@shuniu21 \n学习药理的oder、ed蛆、162cm35kg、鼻吸130mgDPT存活、休学无所事事、尼古丁依赖持续、外出无能家里蹲。（互fo欢迎~查成分回fo回私信这些！有时候没及时回是上限了。。等等我´꒳` ）BTW 好想有人能莫名私我一串口令啊⩌⩊⩌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "shuniu21"
+              }
+            ]
+          }
+        },
+        "id": "1781745564738281472",
+        "is_identity_verified": false,
+        "location": "在化学极乐世界无实体的电子枢纽ww",
+        "most_recent_tweet_id": "2111494104542859494",
+        "name": "枢纽Toky",
+        "pinned_tweet_id": "2108233279229047033",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1781745564738281472/1780291296",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059978102059696128/DD34Uxdu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 964,
+          "following_count": 388,
+          "like_count": 2384,
+          "listed_count": 2,
+          "media_count": 156,
+          "tweet_count": 914
+        },
+        "url": "",
+        "username": "Stolly21_TG",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

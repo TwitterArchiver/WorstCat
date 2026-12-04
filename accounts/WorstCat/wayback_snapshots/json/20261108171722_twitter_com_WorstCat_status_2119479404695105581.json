@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2119389895894675572",
+    "created_at": "2026-11-08T17:17:22.000Z",
+    "display_text_range": [
+      10,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T18:17:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119479404695105581"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1223605213547753475",
+          "start": 0,
+          "username": "Huahewei"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119479404695105581",
+    "in_reply_to_user_id": "1223605213547753475",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119400228742975664",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Huahewei 那就换bzd或者雷生类的试试呢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2119389895894675572",
+        "created_at": "2026-11-08T17:17:22.000Z",
+        "display_text_range": [
+          10,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T18:17:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119479404695105581"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1223605213547753475",
+              "start": 0,
+              "username": "Huahewei"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119479404695105581",
+        "in_reply_to_user_id": "1223605213547753475",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119400228742975664",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Huahewei 那就换bzd或者雷生类的试试呢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1223605213547753475",
+        "conversation_id": "2119389895894675572",
+        "created_at": "2026-11-08T12:02:45.000Z",
+        "display_text_range": [
+          10,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T13:02:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119400228742975664"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "467659726",
+              "start": 0,
+              "username": "WorstCat"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119400228742975664",
+        "in_reply_to_user_id": "467659726",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 86,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119389895894675572",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@WorstCat 我也开过 右佐匹克隆 感觉没啥用啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2119479404695105581",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3520,
+          "following_count": 328,
+          "like_count": 31417,
+          "listed_count": 5,
+          "media_count": 378,
+          "tweet_count": 3530
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-01T13:53:19.000Z",
+        "description": "喜欢贞操带 镣铐 私信都会看 欢迎交流  丨 q:341214120 取向女！",
+        "id": "1223605213547753475",
+        "is_identity_verified": false,
+        "location": "023",
+        "most_recent_tweet_id": "2119437468806300001",
+        "name": "花鹤娓",
+        "pinned_tweet_id": "2068922590132113666",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1223605213547753475/1580566820",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1506181214138380294/dbKlO5LH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8821,
+          "following_count": 827,
+          "like_count": 14253,
+          "listed_count": 29,
+          "media_count": 68,
+          "tweet_count": 5923
+        },
+        "url": "",
+        "username": "Huahewei",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

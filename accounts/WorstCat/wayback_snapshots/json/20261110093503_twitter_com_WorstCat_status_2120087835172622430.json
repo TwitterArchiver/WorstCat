@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2119802506599604258",
+    "created_at": "2026-11-10T09:35:03.000Z",
+    "display_text_range": [
+      17,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T10:35:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120087835172622430"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "4888619321",
+          "start": 0,
+          "username": "hanjiangxuesama"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120087835172622430",
+    "in_reply_to_user_id": "4888619321",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120087000900636876",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hanjiangxuesama 有没有什么推荐的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2119802506599604258",
+        "created_at": "2026-11-10T09:35:03.000Z",
+        "display_text_range": [
+          17,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T10:35:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120087835172622430"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "4888619321",
+              "start": 0,
+              "username": "hanjiangxuesama"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120087835172622430",
+        "in_reply_to_user_id": "4888619321",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120087000900636876",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hanjiangxuesama 有没有什么推荐的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "4888619321",
+        "conversation_id": "2119802506599604258",
+        "created_at": "2026-11-10T09:31:44.000Z",
+        "display_text_range": [
+          10,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T10:31:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120087000900636876"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "467659726",
+              "start": 0,
+              "username": "WorstCat"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120087000900636876",
+        "in_reply_to_user_id": "467659726",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120084126464413966",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@WorstCat 这样子，到时候我可能换国外了哈哈，我以前也是觉得好看才买的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2120087835172622430",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3596,
+          "following_count": 331,
+          "like_count": 31507,
+          "listed_count": 5,
+          "media_count": 380,
+          "tweet_count": 3556
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-02-08T15:13:44.000Z",
+        "description": "这里雪儿，喜欢镣铐（从小就喜欢），全都是自己拍的（在努力改善拍照技术啊啊啊啊啊），无主，不找主，拍的风格幼态（双马尾），cos等等，图包/接定拍，🚪52（买图定拍）/188（包含聊天），企鹅：1324503768。",
+        "id": "4888619321",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120087000900636876",
+        "name": "寒江雪",
+        "pinned_tweet_id": "2064914381004271870",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4888619321/1793866701",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118256518143619072/8fe9Ihcj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1846,
+          "following_count": 251,
+          "like_count": 1532,
+          "listed_count": 3,
+          "media_count": 55,
+          "tweet_count": 2602
+        },
+        "url": "",
+        "username": "hanjiangxuesama",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

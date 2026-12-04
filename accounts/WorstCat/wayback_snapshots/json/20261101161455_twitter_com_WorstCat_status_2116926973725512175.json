@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2116848165391577142",
+    "created_at": "2026-11-01T16:14:55.000Z",
+    "display_text_range": [
+      10,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T17:14:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116926973725512175"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2111452648155250688",
+          "start": 0,
+          "username": "xpanncai"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116926973725512175",
+    "in_reply_to_user_id": "2111452648155250688",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116873064629846325",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xpanncai 对诶，不过这个是露天的也还好吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2116848165391577142",
+        "created_at": "2026-11-01T16:14:55.000Z",
+        "display_text_range": [
+          10,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T17:14:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116926973725512175"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2111452648155250688",
+              "start": 0,
+              "username": "xpanncai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116926973725512175",
+        "in_reply_to_user_id": "2111452648155250688",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116873064629846325",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xpanncai 对诶，不过这个是露天的也还好吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2111452648155250688",
+        "conversation_id": "2116848165391577142",
+        "created_at": "2026-11-01T12:40:42.000Z",
+        "display_text_range": [
+          10,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T13:40:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116873064629846325"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "467659726",
+              "start": 0,
+              "username": "WorstCat"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116873064629846325",
+        "in_reply_to_user_id": "467659726",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116848165391577142",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@WorstCat 医院消防楼梯那烟味散得慢，待一会儿衣服上就带味了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2116926973725512175",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3264,
+          "following_count": 280,
+          "like_count": 29621,
+          "listed_count": 6,
+          "media_count": 363,
+          "tweet_count": 3330
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-17T13:43:58.000Z",
+        "description": "家庭新闻社 - 科技·航天·AI·美食·生活\nA family news club - Tech · Space · AI · Food · Life",
+        "id": "2111452648155250688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116888086793916569",
+        "name": "NMC",
+        "pinned_tweet_id": "2112771071870927013",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2111452648155250688/1792259940",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112509479321563136/j8tVChJ8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 153,
+          "following_count": 564,
+          "like_count": 13,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 1613
+        },
+        "url": "",
+        "username": "xpanncai",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

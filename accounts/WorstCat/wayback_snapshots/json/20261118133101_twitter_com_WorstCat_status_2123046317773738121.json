@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      }
+    ],
+    "conversation_id": "2122963842791592366",
+    "created_at": "2026-11-18T13:31:01.000Z",
+    "display_text_range": [
+      10,
+      114
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T14:31:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123046317773738121"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1640016063478857729",
+          "start": 0,
+          "username": "RedTing5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123046317773738121",
+    "in_reply_to_user_id": "1640016063478857729",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123021167648706852",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RedTing5 药效太猛了做完治疗爬不起来还突然爆发疼，医生问我吃了多少平壤槟榔晕成这样，我说吃了300嘿嘿嘿，看內幻小电影睡着了我甚至还一直在描述我看到的场景，最后睡着了还在说梦话，医生表示不信我才吃了300(ૢ˃ꌂ˂⁎)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2122963842791592366",
+        "created_at": "2026-11-18T13:31:01.000Z",
+        "display_text_range": [
+          10,
+          114
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T14:31:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123046317773738121"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1640016063478857729",
+              "start": 0,
+              "username": "RedTing5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123046317773738121",
+        "in_reply_to_user_id": "1640016063478857729",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123021167648706852",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RedTing5 药效太猛了做完治疗爬不起来还突然爆发疼，医生问我吃了多少平壤槟榔晕成这样，我说吃了300嘿嘿嘿，看內幻小电影睡着了我甚至还一直在描述我看到的场景，最后睡着了还在说梦话，医生表示不信我才吃了300(ૢ˃ꌂ˂⁎)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1640016063478857729",
+        "conversation_id": "2122963842791592366",
+        "created_at": "2026-11-18T11:51:04.000Z",
+        "display_text_range": [
+          10,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T12:51:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123021167648706852"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "467659726",
+              "start": 0,
+              "username": "WorstCat"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123021167648706852",
+        "in_reply_to_user_id": "467659726",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122963842791592366",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@WorstCat 怎么了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2123046317773738121",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3771,
+          "following_count": 327,
+          "like_count": 31941,
+          "listed_count": 5,
+          "media_count": 394,
+          "tweet_count": 3671
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-26T15:41:26.000Z",
+        "description": "2008.01.05/重度抑郁/恐怖性焦虑/不会社交/可以互关呀/低精力/我爱你们\n想能认识更多和我一样的人\n🚪20可以加我QQ\n防走丢@RedMesh5",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 77,
+                "start": 68,
+                "username": "RedMesh5"
+              }
+            ]
+          }
+        },
+        "id": "1640016063478857729",
+        "is_identity_verified": false,
+        "location": "互联网角落",
+        "most_recent_tweet_id": "2123021167648706852",
+        "name": "Red Ting",
+        "pinned_tweet_id": "2113984513428578434",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1640016063478857729/1792847547",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113981081703628801/1WIS_9Uf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 142,
+          "following_count": 441,
+          "like_count": 4430,
+          "listed_count": 0,
+          "media_count": 61,
+          "tweet_count": 1704
+        },
+        "url": "",
+        "username": "RedTing5",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

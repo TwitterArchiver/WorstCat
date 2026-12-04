@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2115667895300800693",
+    "created_at": "2026-10-29T04:51:48.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T05:51:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115667895300800693"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2113655779085733890",
+          "start": 3,
+          "username": "Beatrice4Back"
+        },
+        {
+          "end": 62,
+          "id": "2103931868261568512",
+          "start": 47,
+          "username": "Beatrice3Mint5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115667895300800693",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 52
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113659558791127444",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Beatrice4Back: 大家好！Beatrice又又又复活了\n继4kfo的第三世@Beatrice3Mint5 申诉一周无果后\n我又转生了 希望大家助力我寻回好友们\n我渴望与大家交朋友和分享我的日常 我不是机器人\n我有重度焦虑和重度睡眠障碍\n此账号会记录我使用药物…"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [Beatrice3Mint5].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "Beatrice3Mint5",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "Beatrice3Mint5"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2113659546380156929",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVU6KKYaQAEaNX1.jpg",
+        "width": 942
+      },
+      {
+        "height": 1707,
+        "media_key": "3_2113659546380140545",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVU6KKYaAAEg7Xd.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2113659546417971200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVU6KKhbQAA8q1L.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1922,
+        "media_key": "3_2113659546367623168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVU6KKVbAAAMDA2.jpg",
+        "width": 1282
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2115667895300800693",
+        "created_at": "2026-10-29T04:51:48.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T05:51:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115667895300800693"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2113655779085733890",
+              "start": 3,
+              "username": "Beatrice4Back"
+            },
+            {
+              "end": 62,
+              "id": "2103931868261568512",
+              "start": 47,
+              "username": "Beatrice3Mint5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115667895300800693",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 52
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113659558791127444",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Beatrice4Back: 大家好！Beatrice又又又复活了\n继4kfo的第三世@Beatrice3Mint5 申诉一周无果后\n我又转生了 希望大家助力我寻回好友们\n我渴望与大家交朋友和分享我的日常 我不是机器人\n我有重度焦虑和重度睡眠障碍\n此账号会记录我使用药物…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113659546380156929",
+            "3_2113659546380140545",
+            "3_2113659546417971200",
+            "3_2113659546367623168"
+          ]
+        },
+        "author_id": "2113655779085733890",
+        "conversation_id": "2113659558791127444",
+        "created_at": "2026-10-23T15:51:23.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T16:51:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113659558791127444"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 43,
+              "id": "2103931868261568512",
+              "start": 28,
+              "username": "Beatrice3Mint5"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VR21eZYnyt",
+              "end": 176,
+              "expanded_url": "https://x.com/Beatrice4Back/status/2113659558791127444/photo/1",
+              "media_key": "3_2113659546380156929",
+              "start": 153,
+              "url": "https://t.co/VR21eZYnyt"
+            },
+            {
+              "display_url": "pic.x.com/VR21eZYnyt",
+              "end": 176,
+              "expanded_url": "https://x.com/Beatrice4Back/status/2113659558791127444/photo/1",
+              "media_key": "3_2113659546380140545",
+              "start": 153,
+              "url": "https://t.co/VR21eZYnyt"
+            },
+            {
+              "display_url": "pic.x.com/VR21eZYnyt",
+              "end": 176,
+              "expanded_url": "https://x.com/Beatrice4Back/status/2113659558791127444/photo/1",
+              "media_key": "3_2113659546417971200",
+              "start": 153,
+              "url": "https://t.co/VR21eZYnyt"
+            },
+            {
+              "display_url": "pic.x.com/VR21eZYnyt",
+              "end": 176,
+              "expanded_url": "https://x.com/Beatrice4Back/status/2113659558791127444/photo/1",
+              "media_key": "3_2113659546367623168",
+              "start": 153,
+              "url": "https://t.co/VR21eZYnyt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113659558791127444",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113659546380156929"
+          },
+          {
+            "media_key": "3_2113659546380140545"
+          },
+          {
+            "media_key": "3_2113659546417971200"
+          },
+          {
+            "media_key": "3_2113659546367623168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 30,
+          "impression_count": 30583,
+          "like_count": 367,
+          "quote_count": 5,
+          "reply_count": 113,
+          "retweet_count": 52
+        },
+        "reply_settings": "everyone",
+        "text": "大家好！Beatrice又又又复活了\n继4kfo的第三世@Beatrice3Mint5 申诉一周无果后\n我又转生了 希望大家助力我寻回好友们\n我渴望与大家交朋友和分享我的日常 我不是机器人\n我有重度焦虑和重度睡眠障碍\n此账号会记录我使用药物治疗自己的过程 会发药物报告\n我会每天更新的 我渴望得到大家的爱 https://t.co/VR21eZYnyt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2115667895300800693",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3248,
+          "following_count": 270,
+          "like_count": 28500,
+          "listed_count": 6,
+          "media_count": 360,
+          "tweet_count": 3272
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-23T15:37:24.000Z",
+        "description": "前世@Beatrice3Mint5\n重度焦虑➕重度睡眠障碍治疗中 \n166cm/40kg/腰围55cm\n互fo私",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 2,
+                "username": "Beatrice3Mint5"
+              }
+            ]
+          }
+        },
+        "id": "2113655779085733890",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115667740778479852",
+        "name": "Beatrice",
+        "pinned_tweet_id": "2113659558791127444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113655779085733890/1792772116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113656633629048833/dSG3SST7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1117,
+          "following_count": 183,
+          "like_count": 522,
+          "listed_count": 2,
+          "media_count": 12,
+          "tweet_count": 46
+        },
+        "url": "",
+        "username": "Beatrice4Back",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

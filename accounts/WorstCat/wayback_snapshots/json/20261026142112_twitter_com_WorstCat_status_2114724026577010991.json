@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2114691018511855754",
+    "created_at": "2026-10-26T14:21:12.000Z",
+    "display_text_range": [
+      8,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T15:21:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114724026577010991"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2034502237662363648",
+          "start": 0,
+          "username": "BG5JKN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114724026577010991",
+    "in_reply_to_user_id": "2034502237662363648",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114691018511855754",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BG5JKN Σ( ° △ °|||)︴那个东西没有感觉吧，只能很困又止疼"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2114691018511855754",
+        "created_at": "2026-10-26T14:21:12.000Z",
+        "display_text_range": [
+          8,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T15:21:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114724026577010991"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2034502237662363648",
+              "start": 0,
+              "username": "BG5JKN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114724026577010991",
+        "in_reply_to_user_id": "2034502237662363648",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114691018511855754",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BG5JKN Σ( ° △ °|||)︴那个东西没有感觉吧，只能很困又止疼"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2034502237662363648",
+        "conversation_id": "2114691018511855754",
+        "created_at": "2026-10-26T12:10:02.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T13:10:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114691018511855754"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114691018511855754",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 341,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我的精神状态已经到了想去急诊科抢舒芬太尼自己静推的地步了；还有拜耳1898年上市的那款吃了能给人带了英雄感的非处方药什么时候可以返场啊😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2114724026577010991",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3240,
+          "following_count": 254,
+          "like_count": 27698,
+          "listed_count": 6,
+          "media_count": 360,
+          "tweet_count": 3243
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-19T05:28:33.000Z",
+        "description": "INFP",
+        "id": "2034502237662363648",
+        "is_identity_verified": false,
+        "location": "江西省精神卫生中心",
+        "most_recent_tweet_id": "2114691018511855754",
+        "name": "夜阑墨清凛",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2034502237662363648/1776062094",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043578570673688576/2g7Y-HaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23,
+          "following_count": 123,
+          "like_count": 679,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 39
+        },
+        "url": "",
+        "username": "BG5JKN",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

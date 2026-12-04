@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2124412550364479779",
+    "created_at": "2026-11-22T20:39:22.000Z",
+    "display_text_range": [
+      9,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T21:39:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124603666871279904"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1655439722062426112",
+          "start": 0,
+          "username": "S__Dean"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124603666871279904",
+    "in_reply_to_user_id": "1655439722062426112",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124597769981898789",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@S__Dean 达到治疗药效再考虑能维持的最低剂量，除非egfr太低，医生这样不符合诊疗规范也没有同理心"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2124412550364479779",
+        "created_at": "2026-11-22T20:39:22.000Z",
+        "display_text_range": [
+          9,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T21:39:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124603666871279904"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1655439722062426112",
+              "start": 0,
+              "username": "S__Dean"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124603666871279904",
+        "in_reply_to_user_id": "1655439722062426112",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124597769981898789",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@S__Dean 达到治疗药效再考虑能维持的最低剂量，除非egfr太低，医生这样不符合诊疗规范也没有同理心"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1655439722062426112",
+        "conversation_id": "2124412550364479779",
+        "created_at": "2026-11-22T20:15:56.000Z",
+        "display_text_range": [
+          10,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T21:15:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124597769981898789"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "467659726",
+              "start": 0,
+              "username": "WorstCat"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124597769981898789",
+        "in_reply_to_user_id": "467659726",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124597165901418685",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@WorstCat 医生觉得我是小屁孩让我少吃😥😥"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2124603666871279904",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3778,
+          "following_count": 342,
+          "like_count": 32996,
+          "listed_count": 5,
+          "media_count": 397,
+          "tweet_count": 3777
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-08T05:09:30.000Z",
+        "description": "Bipolar/Schizophrenia/OSDD  MTX/MALE\nhe/him/they/them\nINTJ/ISTP 💊  🩸 🏍️ 🎨\n175cm/57kg\n2007 /ACE/🏳️‍🌈🏳️‍⚧️ LGBTQ+ ally\nbackup account:@SK__Dean",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 141,
+                "start": 132,
+                "username": "SK__Dean"
+              }
+            ]
+          }
+        },
+        "id": "1655439722062426112",
+        "is_identity_verified": false,
+        "location": "IDK",
+        "most_recent_tweet_id": "2124597769981898789",
+        "name": "Dean",
+        "pinned_tweet_id": "2119827957766357316",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1655439722062426112/1683522917",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1933792368156946438/YthJ9bOs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 53,
+          "following_count": 109,
+          "like_count": 269,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 95
+        },
+        "url": "",
+        "username": "S__Dean",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127260817406267392",
+        "3_2127260908430983168",
+        "3_2127260933416468480",
+        "3_2127261011686436864",
+        "3_2127261123686842368"
+      ]
+    },
+    "author_id": "467659726",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2127261197695353307",
+    "created_at": "2026-11-30T04:39:26.000Z",
+    "display_text_range": [
+      0,
+      149
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T05:39:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127261197695353307"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/xvnKsB81Xj",
+          "end": 173,
+          "expanded_url": "https://x.com/WorstCat/status/2127261197695353307/photo/1",
+          "media_key": "3_2127260817406267392",
+          "start": 150,
+          "url": "https://t.co/xvnKsB81Xj"
+        },
+        {
+          "display_url": "pic.x.com/xvnKsB81Xj",
+          "end": 173,
+          "expanded_url": "https://x.com/WorstCat/status/2127261197695353307/photo/2",
+          "media_key": "3_2127260908430983168",
+          "start": 150,
+          "url": "https://t.co/xvnKsB81Xj"
+        },
+        {
+          "display_url": "pic.x.com/xvnKsB81Xj",
+          "end": 173,
+          "expanded_url": "https://x.com/WorstCat/status/2127261197695353307/photo/3",
+          "media_key": "3_2127260933416468480",
+          "start": 150,
+          "url": "https://t.co/xvnKsB81Xj"
+        },
+        {
+          "display_url": "pic.x.com/xvnKsB81Xj",
+          "end": 173,
+          "expanded_url": "https://x.com/WorstCat/status/2127261197695353307/photo/4",
+          "media_key": "3_2127261011686436864",
+          "start": 150,
+          "url": "https://t.co/xvnKsB81Xj"
+        },
+        {
+          "display_url": "pic.x.com/xvnKsB81Xj",
+          "end": 173,
+          "expanded_url": "https://x.com/WorstCat/status/2127261197695353307/photo/5",
+          "media_key": "3_2127261123686842368",
+          "start": 150,
+          "url": "https://t.co/xvnKsB81Xj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127261197695353307",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127260817406267392"
+      },
+      {
+        "media_key": "3_2127260908430983168"
+      },
+      {
+        "media_key": "3_2127260933416468480"
+      },
+      {
+        "media_key": "3_2127261011686436864"
+      },
+      {
+        "media_key": "3_2127261123686842368"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "累死猫了，今天出去打猎，去招行办了对公业务，又把招行卡换成了快要绝版的kitty卡面金葵花，还送了个杯子，行情那么差理财经理也没啥理财可推荐的笑死猫了(ૢ˃ꌂ˂⁎)\n然后去医院打猎，开了10盒氨酚oxy和劳拉，医生很麻利什么也没问，花了215，够缓解爆发疼很久的了🥺下午还要去找中医阿姨cos刺猬🦔 https://t.co/xvnKsB81Xj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2127260817406267392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYWMcVYbkAA9COc.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3247,
+        "media_key": "3_2127260908430983168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYWMhoeagAA3CnK.jpg",
+        "width": 1862
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2127260933416468480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYWMjFjawAATo6Z.jpg",
+        "width": 3072
+      },
+      {
+        "height": 2921,
+        "media_key": "3_2127261011686436864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYWMnpIbsAAOJaG.jpg",
+        "width": 4096
+      },
+      {
+        "height": 2812,
+        "media_key": "3_2127261123686842368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYWMuKXaQAA1oBR.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127260817406267392",
+            "3_2127260908430983168",
+            "3_2127260933416468480",
+            "3_2127261011686436864",
+            "3_2127261123686842368"
+          ]
+        },
+        "author_id": "467659726",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127261197695353307",
+        "created_at": "2026-11-30T04:39:26.000Z",
+        "display_text_range": [
+          0,
+          149
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T05:39:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127261197695353307"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xvnKsB81Xj",
+              "end": 173,
+              "expanded_url": "https://x.com/WorstCat/status/2127261197695353307/photo/1",
+              "media_key": "3_2127260817406267392",
+              "start": 150,
+              "url": "https://t.co/xvnKsB81Xj"
+            },
+            {
+              "display_url": "pic.x.com/xvnKsB81Xj",
+              "end": 173,
+              "expanded_url": "https://x.com/WorstCat/status/2127261197695353307/photo/2",
+              "media_key": "3_2127260908430983168",
+              "start": 150,
+              "url": "https://t.co/xvnKsB81Xj"
+            },
+            {
+              "display_url": "pic.x.com/xvnKsB81Xj",
+              "end": 173,
+              "expanded_url": "https://x.com/WorstCat/status/2127261197695353307/photo/3",
+              "media_key": "3_2127260933416468480",
+              "start": 150,
+              "url": "https://t.co/xvnKsB81Xj"
+            },
+            {
+              "display_url": "pic.x.com/xvnKsB81Xj",
+              "end": 173,
+              "expanded_url": "https://x.com/WorstCat/status/2127261197695353307/photo/4",
+              "media_key": "3_2127261011686436864",
+              "start": 150,
+              "url": "https://t.co/xvnKsB81Xj"
+            },
+            {
+              "display_url": "pic.x.com/xvnKsB81Xj",
+              "end": 173,
+              "expanded_url": "https://x.com/WorstCat/status/2127261197695353307/photo/5",
+              "media_key": "3_2127261123686842368",
+              "start": 150,
+              "url": "https://t.co/xvnKsB81Xj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127261197695353307",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127260817406267392"
+          },
+          {
+            "media_key": "3_2127260908430983168"
+          },
+          {
+            "media_key": "3_2127260933416468480"
+          },
+          {
+            "media_key": "3_2127261011686436864"
+          },
+          {
+            "media_key": "3_2127261123686842368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "累死猫了，今天出去打猎，去招行办了对公业务，又把招行卡换成了快要绝版的kitty卡面金葵花，还送了个杯子，行情那么差理财经理也没啥理财可推荐的笑死猫了(ૢ˃ꌂ˂⁎)\n然后去医院打猎，开了10盒氨酚oxy和劳拉，医生很麻利什么也没问，花了215，够缓解爆发疼很久的了🥺下午还要去找中医阿姨cos刺猬🦔 https://t.co/xvnKsB81Xj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2127261197695353307",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3789,
+          "following_count": 346,
+          "like_count": 33603,
+          "listed_count": 5,
+          "media_count": 401,
+          "tweet_count": 3830
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

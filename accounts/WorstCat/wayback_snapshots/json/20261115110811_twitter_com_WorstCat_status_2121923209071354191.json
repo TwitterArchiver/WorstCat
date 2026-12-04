@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121923185868443649"
+      ]
+    },
+    "author_id": "467659726",
+    "conversation_id": "2121923209071354191",
+    "created_at": "2026-11-15T11:08:11.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T12:08:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121923209071354191"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/jBRqimr9tJ",
+          "end": 93,
+          "expanded_url": "https://x.com/WorstCat/status/2121923209071354191/photo/1",
+          "media_key": "3_2121923185868443649",
+          "start": 70,
+          "url": "https://t.co/jBRqimr9tJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121923209071354191",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121923185868443649"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "啊啊啊啊啊啊啊啊我刚推开门想出去抽烟，楼梯正面就有个男的下来和我大眼瞪小眼，吓得赶紧关上门，不知道有没有看到我的脚镣呜呜呜应该是看到了吧🥺 https://t.co/jBRqimr9tJ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2121923185868443649",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXKV5SZakAEcTEq.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121923185868443649"
+          ]
+        },
+        "author_id": "467659726",
+        "conversation_id": "2121923209071354191",
+        "created_at": "2026-11-15T11:08:11.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T12:08:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121923209071354191"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jBRqimr9tJ",
+              "end": 93,
+              "expanded_url": "https://x.com/WorstCat/status/2121923209071354191/photo/1",
+              "media_key": "3_2121923185868443649",
+              "start": 70,
+              "url": "https://t.co/jBRqimr9tJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121923209071354191",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121923185868443649"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "啊啊啊啊啊啊啊啊我刚推开门想出去抽烟，楼梯正面就有个男的下来和我大眼瞪小眼，吓得赶紧关上门，不知道有没有看到我的脚镣呜呜呜应该是看到了吧🥺 https://t.co/jBRqimr9tJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2121923209071354191",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3716,
+          "following_count": 333,
+          "like_count": 31825,
+          "listed_count": 5,
+          "media_count": 390,
+          "tweet_count": 3625
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

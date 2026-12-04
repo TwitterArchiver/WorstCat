@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2117067230341218530",
+    "created_at": "2026-11-02T02:13:44.000Z",
+    "display_text_range": [
+      13,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T03:13:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117077669217194212"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1884513420965482496",
+          "start": 0,
+          "username": "cool_light_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117077669217194212",
+    "in_reply_to_user_id": "1884513420965482496",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117067230341218530",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cool_light_ 你还想要舒，直接布洛芬就打发咯"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2117067230341218530",
+        "created_at": "2026-11-02T02:13:44.000Z",
+        "display_text_range": [
+          13,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T03:13:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117077669217194212"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1884513420965482496",
+              "start": 0,
+              "username": "cool_light_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117077669217194212",
+        "in_reply_to_user_id": "1884513420965482496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117067230341218530",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cool_light_ 你还想要舒，直接布洛芬就打发咯"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1884513420965482496",
+        "conversation_id": "2117067230341218530",
+        "created_at": "2026-11-02T01:32:15.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T02:32:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117067230341218530"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117067230341218530",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 41,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "医生，医生，我只是一个就是想要那个我因为我前两天撞着了嘛，就是骑车摔着了，让人撞了。就是浑身上下有点儿疼，我听说那个什么舒芬太尼挺管用的，你给我开一点吧。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2117077669217194212",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3269,
+          "following_count": 284,
+          "like_count": 30026,
+          "listed_count": 6,
+          "media_count": 363,
+          "tweet_count": 3347
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-29T08:06:46.000Z",
+        "description": "神的诞生日 2011.11.1丨神的名字 冷光丨hrt：2026.8.19丨重抑重焦丨🔪✋丨💊丨希望能和大家交朋友呢喵呜丨友一切丨文拉法辛 阿立哌唑 碳酸锂重度依赖丨好想成为心理委员啊丨棍母丨对象是阿普唑仑丨喜欢女的",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/coollight",
+                "end": 23,
+                "expanded_url": "https://ngl.link/coollight",
+                "start": 0,
+                "url": "https://t.co/cegg0LGnRf"
+              }
+            ]
+          }
+        },
+        "id": "1884513420965482496",
+        "is_identity_verified": false,
+        "location": "向我发送匿名消息→",
+        "most_recent_tweet_id": "2117067230341218530",
+        "name": "昨日的梦是否醒来🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1884513420965482496/1792052879",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110569323505049600/Jri7wgUj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 519,
+          "following_count": 880,
+          "like_count": 1535,
+          "listed_count": 1,
+          "media_count": 34,
+          "tweet_count": 595
+        },
+        "url": "https://t.co/cegg0LGnRf",
+        "username": "cool_light_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

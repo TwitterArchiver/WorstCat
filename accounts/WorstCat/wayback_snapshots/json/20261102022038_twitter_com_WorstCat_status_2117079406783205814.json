@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2116888877080494176",
+    "created_at": "2026-11-02T02:20:38.000Z",
+    "display_text_range": [
+      15,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T03:20:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117079406783205814"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1870858980752543744",
+          "start": 0,
+          "username": "AzaelRose1017"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117079406783205814",
+    "in_reply_to_user_id": "1870858980752543744",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116888877080494176",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AzaelRose1017 乖乖的不哈气是豪猫🐱φ(≧ω≦*)♪"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11683,
+        "height": 1280,
+        "media_key": "13_2116888821186887680",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116888821186887680/img/anRQfG1dWJph7dhr.jpg",
+        "public_metrics": {
+          "view_count": 50
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116888821186887680/vid/avc1/320x568/gbUi4Ud5o9KTe_Q5.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116888821186887680/vid/avc1/480x852/uKKRWo77UYjV94gk.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116888821186887680/vid/avc1/720x1280/Z2RElPAcNFLdqroj.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116888821186887680/pl/NFC1sqZbjI-CFATg.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2116888877080494176",
+        "created_at": "2026-11-02T02:20:38.000Z",
+        "display_text_range": [
+          15,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T03:20:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117079406783205814"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1870858980752543744",
+              "start": 0,
+              "username": "AzaelRose1017"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117079406783205814",
+        "in_reply_to_user_id": "1870858980752543744",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116888877080494176",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AzaelRose1017 乖乖的不哈气是豪猫🐱φ(≧ω≦*)♪"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116888821186887680"
+          ]
+        },
+        "author_id": "1870858980752543744",
+        "conversation_id": "2116888877080494176",
+        "created_at": "2026-11-01T13:43:32.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T14:43:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116888877080494176"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lT8a2gsWNK",
+              "end": 31,
+              "expanded_url": "https://x.com/AzaelRose1017/status/2116888877080494176/video/1",
+              "media_key": "13_2116888821186887680",
+              "start": 8,
+              "url": "https://t.co/lT8a2gsWNK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116888877080494176",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2116888821186887680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 150,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "练习神人持猫法 https://t.co/lT8a2gsWNK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2117079406783205814",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3270,
+          "following_count": 286,
+          "like_count": 30025,
+          "listed_count": 6,
+          "media_count": 363,
+          "tweet_count": 3353
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-22T15:48:53.000Z",
+        "description": "僕らの記憶を掠わないで\n＝阿清/双相／自伤／BPD/ADHD/ED／💊／泛性恋/switch/心理性别是阿普唑仑/互fo会查成分,遗漏请私信\n只是发日常和碎碎念",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/azael78737",
+                "end": 23,
+                "expanded_url": "https://ngl.link/azael78737",
+                "start": 0,
+                "url": "https://t.co/KzLOK1g1xJ"
+              }
+            ]
+          }
+        },
+        "id": "1870858980752543744",
+        "is_identity_verified": false,
+        "location": "地卫一",
+        "most_recent_tweet_id": "2116935439307489371",
+        "name": "爱与致幻剂",
+        "pinned_tweet_id": "2103462844876353965",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1870858980752543744/1791911128",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103064899911897089/S2d4YqfG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 409,
+          "following_count": 222,
+          "like_count": 2771,
+          "listed_count": 0,
+          "media_count": 256,
+          "tweet_count": 1522
+        },
+        "url": "https://t.co/KzLOK1g1xJ",
+        "username": "AzaelRose1017",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

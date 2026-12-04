@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2127756302927728676",
+    "created_at": "2026-12-02T20:27:10.000Z",
+    "display_text_range": [
+      9,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T21:27:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128224478161412182"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "961412809845174272",
+          "start": 0,
+          "username": "krt_rio"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128224478161412182",
+    "in_reply_to_user_id": "961412809845174272",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127769339617235333",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@krt_rio 嘿嘿嘿买的现成贴片的贼方便，谢谢宝宝呀"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2127756302927728676",
+        "created_at": "2026-12-02T20:27:10.000Z",
+        "display_text_range": [
+          9,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T21:27:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128224478161412182"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "961412809845174272",
+              "start": 0,
+              "username": "krt_rio"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128224478161412182",
+        "in_reply_to_user_id": "961412809845174272",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127769339617235333",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@krt_rio 嘿嘿嘿买的现成贴片的贼方便，谢谢宝宝呀"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "961412809845174272",
+        "conversation_id": "2127756302927728676",
+        "created_at": "2026-12-01T14:18:37.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T15:18:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127769339617235333"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "467659726",
+              "start": 0,
+              "username": "WorstCat"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127769339617235333",
+        "in_reply_to_user_id": "467659726",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 179,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127756302927728676",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@WorstCat 指甲好看喵"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2128224478161412182",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3797,
+          "following_count": 349,
+          "like_count": 33768,
+          "listed_count": 5,
+          "media_count": 403,
+          "tweet_count": 3847
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-02-08T01:34:10.000Z",
+        "description": "元宇和島県民・東京府民｜ドイチェス・カイザーライヒ出身渡来人切支丹｜読書·語学·歴史·地学いろいろ｜アマチュアカメラマン｜とある私立女子高在学｜精神的不安定の疑い｜秒速273㍍で急降下した鹿子鳩",
+        "id": "961412809845174272",
+        "is_identity_verified": false,
+        "location": "Easte Grestin, Arstotzka",
+        "most_recent_tweet_id": "2127769339617235333",
+        "name": "花林糖りお",
+        "pinned_tweet_id": "2081283645793517931",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/961412809845174272/1778569414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080948136751886336/X0q2Y-tL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 538,
+          "following_count": 1049,
+          "like_count": 3699,
+          "listed_count": 1,
+          "media_count": 192,
+          "tweet_count": 2562
+        },
+        "url": "",
+        "username": "krt_rio",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

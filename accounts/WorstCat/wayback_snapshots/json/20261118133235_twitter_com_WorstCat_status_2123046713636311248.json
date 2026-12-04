@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2122963842791592366",
+    "created_at": "2026-11-18T13:32:35.000Z",
+    "display_text_range": [
+      11,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T14:32:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123046713636311248"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1127777338907774976",
+          "start": 0,
+          "username": "luogesama"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123046713636311248",
+    "in_reply_to_user_id": "1127777338907774976",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123006485366251932",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@luogesama 宝宝来cos一下沙袋好不好"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2122963842791592366",
+        "created_at": "2026-11-18T13:32:35.000Z",
+        "display_text_range": [
+          11,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T14:32:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123046713636311248"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1127777338907774976",
+              "start": 0,
+              "username": "luogesama"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123046713636311248",
+        "in_reply_to_user_id": "1127777338907774976",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123006485366251932",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@luogesama 宝宝来cos一下沙袋好不好"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1127777338907774976",
+        "conversation_id": "2122963842791592366",
+        "created_at": "2026-11-18T10:52:44.000Z",
+        "display_text_range": [
+          10,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T11:52:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123006485366251932"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "467659726",
+              "start": 0,
+              "username": "WorstCat"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123006485366251932",
+        "in_reply_to_user_id": "467659726",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 91,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122963842791592366",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@WorstCat 多抽烟就好了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2123046713636311248",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3771,
+          "following_count": 327,
+          "like_count": 31942,
+          "listed_count": 5,
+          "media_count": 394,
+          "tweet_count": 3672
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-05-13T03:27:25.000Z",
+        "description": "器械工具定制｜咨询｜树洞｜\n高薪聘请一名模特，有意向私信，淮海省优先！",
+        "id": "1127777338907774976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123029327998799900",
+        "name": "洛敋",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1127777338907774976/1661839272",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1564493350430199810/mRnUN5xj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 101422,
+          "following_count": 1320,
+          "like_count": 1382,
+          "listed_count": 420,
+          "media_count": 91,
+          "tweet_count": 1626
+        },
+        "url": "",
+        "username": "luogesama",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

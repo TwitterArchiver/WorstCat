@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118842294250119168"
+      ]
+    },
+    "author_id": "467659726",
+    "conversation_id": "2118842308041068873",
+    "created_at": "2026-11-06T23:05:47.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T00:05:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118842308041068873"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/eB0nd6USZQ",
+          "end": 51,
+          "expanded_url": "https://x.com/WorstCat/status/2118842308041068873/photo/1",
+          "media_key": "3_2118842294250119168",
+          "start": 28,
+          "url": "https://t.co/eB0nd6USZQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118842308041068873",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118842294250119168"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "傻猫用这样的方式遮住脚镣在楼道里吸烟，就是掩耳盗铃吧🥺 https://t.co/eB0nd6USZQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2118842294250119168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWej1yvaIAAVKlD.jpg",
+        "width": 3077
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118842294250119168"
+          ]
+        },
+        "author_id": "467659726",
+        "conversation_id": "2118842308041068873",
+        "created_at": "2026-11-06T23:05:47.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T00:05:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118842308041068873"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eB0nd6USZQ",
+              "end": 51,
+              "expanded_url": "https://x.com/WorstCat/status/2118842308041068873/photo/1",
+              "media_key": "3_2118842294250119168",
+              "start": 28,
+              "url": "https://t.co/eB0nd6USZQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118842308041068873",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118842294250119168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "傻猫用这样的方式遮住脚镣在楼道里吸烟，就是掩耳盗铃吧🥺 https://t.co/eB0nd6USZQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2118842308041068873",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3313,
+          "following_count": 308,
+          "like_count": 30808,
+          "listed_count": 6,
+          "media_count": 373,
+          "tweet_count": 3441
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

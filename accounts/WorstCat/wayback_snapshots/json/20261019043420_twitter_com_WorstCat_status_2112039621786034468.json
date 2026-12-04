@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2111639263989420480",
+    "created_at": "2026-10-19T04:34:20.000Z",
+    "display_text_range": [
+      12,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T05:34:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112039621786034468"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1665606894499647489",
+          "start": 0,
+          "username": "Hagami8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112039621786034468",
+    "in_reply_to_user_id": "1665606894499647489",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111639263989420480",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Hagami8964 仙人指路Σ( ° △ °|||)︴"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2111635939235942400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU4JsuUbUAAdICM.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2111635939235930112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU4JsuUbIAAdJZG.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2111635939256905728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU4JsuZbMAAjcif.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2111639263989420480",
+        "created_at": "2026-10-19T04:34:20.000Z",
+        "display_text_range": [
+          12,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T05:34:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112039621786034468"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1665606894499647489",
+              "start": 0,
+              "username": "Hagami8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112039621786034468",
+        "in_reply_to_user_id": "1665606894499647489",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111639263989420480",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Hagami8964 仙人指路Σ( ° △ °|||)︴"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111635939235942400",
+            "3_2111635939235930112",
+            "3_2111635939256905728"
+          ]
+        },
+        "author_id": "1665606894499647489",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2111639263989420480",
+        "created_at": "2026-10-18T02:03:27.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T02:55:55.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111637366096179546",
+          "2111639263989420480"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FFZ6Vei0Nj",
+              "end": 127,
+              "expanded_url": "https://x.com/Hagami8964/status/2111639263989420480/photo/1",
+              "media_key": "3_2111635939235942400",
+              "start": 104,
+              "url": "https://t.co/FFZ6Vei0Nj"
+            },
+            {
+              "display_url": "pic.x.com/FFZ6Vei0Nj",
+              "end": 127,
+              "expanded_url": "https://x.com/Hagami8964/status/2111639263989420480/photo/1",
+              "media_key": "3_2111635939235930112",
+              "start": 104,
+              "url": "https://t.co/FFZ6Vei0Nj"
+            },
+            {
+              "display_url": "pic.x.com/FFZ6Vei0Nj",
+              "end": 127,
+              "expanded_url": "https://x.com/Hagami8964/status/2111639263989420480/photo/1",
+              "media_key": "3_2111635939256905728",
+              "start": 104,
+              "url": "https://t.co/FFZ6Vei0Nj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111639263989420480",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111635939235942400"
+          },
+          {
+            "media_key": "3_2111635939235930112"
+          },
+          {
+            "media_key": "3_2111635939256905728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 78,
+          "impression_count": 5003,
+          "like_count": 91,
+          "quote_count": 3,
+          "reply_count": 8,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "这三种化学试剂曾经是注射死刑所用的药物（无不良引导，化学知识科普）\n1.硫喷妥钠用于全身麻醉\n2.泮库溴铵用于使呼吸肌麻痹\n3.氯化钾使心脏停止跳动\n这不会给你任何反悔的时间和机会，不要尝试不要尝试不要尝试 https://t.co/FFZ6Vei0Nj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2112039621786034468",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3212,
+          "following_count": 220,
+          "like_count": 26013,
+          "listed_count": 6,
+          "media_count": 355,
+          "tweet_count": 3146
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-05T06:30:25.000Z",
+        "description": "是人類？！或許是吧｜mtx無性別🍥 無性戀🖤🩶🤍💜 ｜06 ｜双相情感障碍｜日常碎碎念（大部分是負面），非必要要不鍵政｜互fo喵｜提問箱https://t.co/Iuxe55GEBk\n前世@HagamiMotoyori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 109,
+                "start": 94,
+                "username": "HagamiMotoyori"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/hagamimotoyori1",
+                "end": 91,
+                "expanded_url": "https://ngl.link/hagamimotoyori1",
+                "start": 68,
+                "url": "https://t.co/Iuxe55GEBk"
+              }
+            ]
+          }
+        },
+        "id": "1665606894499647489",
+        "is_identity_verified": false,
+        "location": "虛無的盡頭",
+        "most_recent_tweet_id": "2112011465544937635",
+        "name": "⏚羽上元依⏚",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1665606894499647489/1788264650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111082239702519808/4R2dUjLC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 376,
+          "following_count": 369,
+          "like_count": 4815,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 530
+        },
+        "url": "",
+        "username": "Hagami8964",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

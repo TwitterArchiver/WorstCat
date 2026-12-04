@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2118752841435357332",
+    "created_at": "2026-11-06T23:32:27.000Z",
+    "display_text_range": [
+      36,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T00:32:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118849018751242527"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2047454675230769152",
+          "start": 0,
+          "username": "rurika2006"
+        },
+        {
+          "end": 23,
+          "id": "1735894304630124544",
+          "start": 12,
+          "username": "baozilarou"
+        },
+        {
+          "end": 35,
+          "id": "2077920728452853763",
+          "start": 24,
+          "username": "whw8964001"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118849018751242527",
+    "in_reply_to_user_id": "2047454675230769152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 4,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118774791922397394",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rurika2006 @baozilarou @whw8964001 我5月份因为用了一段时间这个直接轻躁了一个月之久~"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2118752841435357332",
+        "created_at": "2026-11-06T23:32:27.000Z",
+        "display_text_range": [
+          36,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T00:32:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118849018751242527"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2047454675230769152",
+              "start": 0,
+              "username": "rurika2006"
+            },
+            {
+              "end": 23,
+              "id": "1735894304630124544",
+              "start": 12,
+              "username": "baozilarou"
+            },
+            {
+              "end": 35,
+              "id": "2077920728452853763",
+              "start": 24,
+              "username": "whw8964001"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118849018751242527",
+        "in_reply_to_user_id": "2047454675230769152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118774791922397394",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rurika2006 @baozilarou @whw8964001 我5月份因为用了一段时间这个直接轻躁了一个月之久~"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047454675230769152",
+        "conversation_id": "2118752841435357332",
+        "created_at": "2026-11-06T18:37:29.000Z",
+        "display_text_range": [
+          24,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T19:37:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118774791922397394"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1735894304630124544",
+              "start": 0,
+              "username": "baozilarou"
+            },
+            {
+              "end": 23,
+              "id": "2077920728452853763",
+              "start": 12,
+              "username": "whw8964001"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118774791922397394",
+        "in_reply_to_user_id": "1735894304630124544",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 26,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118770965710807390",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@baozilarou @whw8964001 我靠太吓人了啊\n我倒是提神 但是给我搞得轻躁狂了 一个月后开始连着惊恐发作 然后精分了\n这个药emmm是我知道自己是双相的原茵"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2118849018751242527",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3315,
+          "following_count": 311,
+          "like_count": 30873,
+          "listed_count": 6,
+          "media_count": 373,
+          "tweet_count": 3445
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-23T23:16:59.000Z",
+        "description": "流されながら 揺れながら\n06｜双相｜demigirl\n在这里只是发疯 碎碎念\n精神状态美丽，查成分互fo~",
+        "id": "2047454675230769152",
+        "is_identity_verified": false,
+        "location": "天津 + 西五区某地",
+        "most_recent_tweet_id": "2118794402730562030",
+        "name": "琉璃花",
+        "pinned_tweet_id": "2114143316627632263",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047454675230769152/1791389812",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101841146292944896/1vpXJXT-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 384,
+          "following_count": 416,
+          "like_count": 11154,
+          "listed_count": 0,
+          "media_count": 43,
+          "tweet_count": 2718
+        },
+        "url": "",
+        "username": "rurika2006",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-16T05:27:21.000Z",
+        "description": "是女孩/精神疾病/生理疾病/六到七级疼痛/谢谢你叫我小姑娘/拼不全我",
+        "id": "1735894304630124544",
+        "is_identity_verified": false,
+        "location": "紫光阁",
+        "most_recent_tweet_id": "2118775517143015743",
+        "name": "麦麦子",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108795139632357377/YVDNmIYY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 138,
+          "following_count": 1193,
+          "like_count": 4947,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 326
+        },
+        "url": "",
+        "username": "baozilarou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-17T00:59:28.000Z",
+        "description": "07上半年丨无证不含糖丨MTF OR MTX丨中国特色健全丨疑似AuDHD BPD丨INFP-T丨强迫症癔症主体丨怕光 怕冷丨可墙内可线下｜左派同志互fo丨分裂碎片化政治经济学 哲学丨被迫oder丨🇹🇼🏳️‍🌈🎌丨💧🏳️‍⚧️🤚",
+        "id": "2077920728452853763",
+        "is_identity_verified": false,
+        "location": "中南海",
+        "most_recent_tweet_id": "2118845266191401455",
+        "name": "永保无产阶级革命性《论共产党员的修养》",
+        "pinned_tweet_id": "2114273836510441645",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077920728452853763/1792900283",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117965208429985792/bouuNBV5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 46,
+          "following_count": 72,
+          "like_count": 572,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 422
+        },
+        "url": "",
+        "username": "whw8964001",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

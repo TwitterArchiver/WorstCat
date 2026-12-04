@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2115196938215993719",
+    "created_at": "2026-10-27T21:40:23.000Z",
+    "display_text_range": [
+      0,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T22:40:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115196938215993719"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/seeFvn/status/…",
+          "end": 43,
+          "expanded_url": "https://twitter.com/seeFvn/status/2114247362617156095",
+          "start": 20,
+          "url": "https://t.co/Zp6PW2B9HR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115196938215993719",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114247362617156095",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我和闺蜜的体验是一致的φ(≧ω≦*)♪ https://t.co/Zp6PW2B9HR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114247351133224960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdQw5ubQAAa-Kw.jpg",
+        "width": 1114
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2115196938215993719",
+        "created_at": "2026-10-27T21:40:23.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T22:40:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115196938215993719"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/seeFvn/status/…",
+              "end": 43,
+              "expanded_url": "https://twitter.com/seeFvn/status/2114247362617156095",
+              "start": 20,
+              "url": "https://t.co/Zp6PW2B9HR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115196938215993719",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114247362617156095",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我和闺蜜的体验是一致的φ(≧ω≦*)♪ https://t.co/Zp6PW2B9HR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114247351133224960"
+          ]
+        },
+        "author_id": "1980612830824132609",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2114247362617156095",
+        "created_at": "2026-10-25T06:47:06.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T07:47:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114247362617156095"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9KLbccRWuk",
+              "end": 34,
+              "expanded_url": "https://x.com/seeFvn/status/2114247362617156095/photo/1",
+              "media_key": "3_2114247351133224960",
+              "start": 11,
+              "url": "https://t.co/9KLbccRWuk"
+            },
+            {
+              "display_url": "x.com/1227uwu/status…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/1227uwu/status/2114009795342827736",
+              "start": 35,
+              "url": "https://t.co/gItCCJoEPO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114247362617156095",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114247351133224960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1963,
+          "like_count": 16,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114009795342827736",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "（处方医师指导用药） https://t.co/9KLbccRWuk https://t.co/gItCCJoEPO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2115196938215993719",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3243,
+          "following_count": 257,
+          "like_count": 27923,
+          "listed_count": 6,
+          "media_count": 360,
+          "tweet_count": 3253
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-21T12:31:20.000Z",
+        "description": "In my Life /尊守 X 及国家行为规范\nEN 学习中/國語 OK/药理 OK/eSIM/dgspost/USDT/USD/BGP/EUR/",
+        "id": "1980612830824132609",
+        "is_identity_verified": true,
+        "location": "London, England",
+        "most_recent_tweet_id": "2115000582834434204",
+        "name": "ee",
+        "pinned_tweet_id": "2064581069702050184",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1980612830824132609/1785674871",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101699422585561088/zg5X_jfN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1091,
+          "following_count": 921,
+          "like_count": 13195,
+          "listed_count": 1,
+          "media_count": 339,
+          "tweet_count": 2733
+        },
+        "url": "",
+        "username": "seeFvn",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

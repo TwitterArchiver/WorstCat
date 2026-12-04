@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2107380726811197508",
+    "created_at": "2026-10-06T14:41:55.000Z",
+    "display_text_range": [
+      31,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T15:41:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107481485829898730"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "12982262",
+          "start": 0,
+          "username": "Mingrui_Wang_CN"
+        },
+        {
+          "end": 30,
+          "id": "101768126",
+          "start": 17,
+          "username": "tzstrawberry"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107481485829898730",
+    "in_reply_to_user_id": "12982262",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107479144904986636",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Mingrui_Wang_CN @tzstrawberry 好可怕(*☉౪⊙*)"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 22248,
+        "height": 1920,
+        "media_key": "13_2107479067176140801",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107479067176140801/img/W3JsdbU-uxyGZSAB.jpg",
+        "public_metrics": {
+          "view_count": 15
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107479067176140801/vid/avc1/320x568/Uw-33c1IIwaezO74.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107479067176140801/vid/avc1/480x852/twTLeZikwE6ifXFx.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107479067176140801/vid/avc1/720x1280/yhbcca2_e6bRrXcu.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107479067176140801/pl/B57AP1o2p9LBlH27.m3u8?tag=14"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2107380726811197508",
+        "created_at": "2026-10-06T14:41:55.000Z",
+        "display_text_range": [
+          31,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T15:41:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107481485829898730"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "12982262",
+              "start": 0,
+              "username": "Mingrui_Wang_CN"
+            },
+            {
+              "end": 30,
+              "id": "101768126",
+              "start": 17,
+              "username": "tzstrawberry"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107481485829898730",
+        "in_reply_to_user_id": "12982262",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107479144904986636",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Mingrui_Wang_CN @tzstrawberry 好可怕(*☉౪⊙*)"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107479067176140801"
+          ]
+        },
+        "author_id": "12982262",
+        "conversation_id": "2107380726811197508",
+        "created_at": "2026-10-06T14:32:37.000Z",
+        "display_text_range": [
+          14,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T15:32:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107479144904986636"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "101768126",
+              "start": 0,
+              "username": "tzstrawberry"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hrAIyidrnw",
+              "end": 163,
+              "expanded_url": "https://x.com/Mingrui_Wang_CN/status/2107479144904986636/video/1",
+              "media_key": "13_2107479067176140801",
+              "start": 140,
+              "url": "https://t.co/hrAIyidrnw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107479144904986636",
+        "in_reply_to_user_id": "101768126",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2107479067176140801"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 118,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107380726811197508",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tzstrawberry 我在玻利维亚的亚马逊雨林被一种带着苍蝇卵的蚊子咬了，苍蝇卵寄生在蚊子咬的包里。我回国后看医生，告诉他们 Gemini 对这个的诊断，他们就这个意思，不相信，说只是普通的感染。两个月后，蚊子卵越来越大。用 Gemini 说的方法，用凡士林给它捂出来了。 https://t.co/hrAIyidrnw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2107481485829898730",
+        "name": "坏猫",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3176,
+          "following_count": 164,
+          "like_count": 22714,
+          "listed_count": 6,
+          "media_count": 347,
+          "tweet_count": 3005
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2008-02-02T15:46:52.000Z",
+        "description": "",
+        "id": "12982262",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2107480914179887605",
+        "name": "Mingrui Wang",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089280878346383360/eKC8CsKC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 279,
+          "following_count": 162,
+          "like_count": 1912,
+          "listed_count": 8,
+          "media_count": 100,
+          "tweet_count": 2250
+        },
+        "url": "",
+        "username": "Mingrui_Wang_CN",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-01-04T14:12:18.000Z",
+        "description": "(๑•̀ω•́๑) 平常心，细心，耐心。喜欢在自己的小世界里，不爱看推。",
+        "id": "101768126",
+        "is_identity_verified": false,
+        "location": "Germany",
+        "most_recent_tweet_id": "2107445279276552694",
+        "name": "淡推的團長🍓",
+        "pinned_tweet_id": "1988939899362480313",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/101768126/1467168576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/868645123483082754/DgHXaKFp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14172,
+          "following_count": 395,
+          "like_count": 1035,
+          "listed_count": 81,
+          "media_count": 3634,
+          "tweet_count": 70975
+        },
+        "url": "",
+        "username": "tzstrawberry",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

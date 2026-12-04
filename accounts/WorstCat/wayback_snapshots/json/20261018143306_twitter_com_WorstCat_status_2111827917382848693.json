@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2111810158196359364",
+    "created_at": "2026-10-18T14:33:06.000Z",
+    "display_text_range": [
+      16,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T15:33:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111827917382848693"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2039759103665278976",
+          "start": 0,
+          "username": "ErosandThanato"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111827917382848693",
+    "in_reply_to_user_id": "2039759103665278976",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111810158196359364",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ErosandThanato 有没有吃了烧心的，五百份接的住吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 960,
+        "media_key": "3_2111810140253147136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU6oIjrbUAAzgLe.jpg",
+        "width": 1080
+      },
+      {
+        "height": 720,
+        "media_key": "3_2111810148654272512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU6oJC-aUAACSsU.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2111810158196359364",
+        "created_at": "2026-10-18T14:33:06.000Z",
+        "display_text_range": [
+          16,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T15:33:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111827917382848693"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2039759103665278976",
+              "start": 0,
+              "username": "ErosandThanato"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111827917382848693",
+        "in_reply_to_user_id": "2039759103665278976",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111810158196359364",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ErosandThanato 有没有吃了烧心的，五百份接的住吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111810140253147136",
+            "3_2111810148654272512"
+          ]
+        },
+        "author_id": "2039759103665278976",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111810158196359364",
+        "created_at": "2026-10-18T13:22:31.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T14:22:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111810158196359364"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eRyt9lYJ6A",
+              "end": 52,
+              "expanded_url": "https://x.com/ErosandThanato/status/2111810158196359364/photo/1",
+              "media_key": "3_2111810140253147136",
+              "start": 29,
+              "url": "https://t.co/eRyt9lYJ6A"
+            },
+            {
+              "display_url": "pic.x.com/eRyt9lYJ6A",
+              "end": 52,
+              "expanded_url": "https://x.com/ErosandThanato/status/2111810158196359364/photo/1",
+              "media_key": "3_2111810148654272512",
+              "start": 29,
+              "url": "https://t.co/eRyt9lYJ6A"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111810158196359364",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111810140253147136"
+          },
+          {
+            "media_key": "3_2111810148654272512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 27,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这个pcpy吃着不烧心（剧本演绎喵 发货肯定还是会足称的 https://t.co/eRyt9lYJ6A"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2111827917382848693",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3213,
+          "following_count": 222,
+          "like_count": 25883,
+          "listed_count": 6,
+          "media_count": 353,
+          "tweet_count": 3144
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-02T17:37:46.000Z",
+        "description": "前世@jianxiexingnb\n雪尘贩卖中 私信问价 买五送一  暂不加墙内\n间歇性 叫我墨水和🦭都可以/女♀️/10高中/双相I型/od/🩸🔪/无性恋/超级喜欢互动/全性别友好/文艺逼/同类互fo✧٩(ˊωˋ*)و✧/直fo就🉑 看到了就会回  没有回的请私信/问我匿名问答↓可以获得我的亲手手写回答加海豹画",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 2,
+                "username": "jianxiexingnb"
+              }
+            ]
+          }
+        },
+        "id": "2039759103665278976",
+        "is_identity_verified": false,
+        "location": "超脫於宇宙之外",
+        "most_recent_tweet_id": "2111810158196359364",
+        "name": "间歇性2.0",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2039759103665278976/1778562730",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111568591548252160/HV6cdgY7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 47,
+          "like_count": 43,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 9
+        },
+        "url": "",
+        "username": "ErosandThanato",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

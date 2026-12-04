@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2115268154125406454",
+    "created_at": "2026-10-28T18:29:31.000Z",
+    "display_text_range": [
+      15,
+      86
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T19:29:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115511292685668453"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1747704021341683712",
+          "start": 0,
+          "username": "LinerFunction"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115511292685668453",
+    "in_reply_to_user_id": "1747704021341683712",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115268154125406454",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LinerFunction 很多人确实忽视了危险性，我遵医嘱使用在医院都发生了几次呼吸抑制，出院后又好几次，甚至精卫的医生都给我开错误的药让我严重呼吸抑制了一次，太可怕了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2115268135444004864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVrxKXnXwAAHByV.jpg",
+        "width": 639
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2115268154125406454",
+        "created_at": "2026-10-28T18:29:31.000Z",
+        "display_text_range": [
+          15,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T19:29:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115511292685668453"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1747704021341683712",
+              "start": 0,
+              "username": "LinerFunction"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115511292685668453",
+        "in_reply_to_user_id": "1747704021341683712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115268154125406454",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LinerFunction 很多人确实忽视了危险性，我遵医嘱使用在医院都发生了几次呼吸抑制，出院后又好几次，甚至精卫的医生都给我开错误的药让我严重呼吸抑制了一次，太可怕了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115268135444004864"
+          ]
+        },
+        "author_id": "1747704021341683712",
+        "conversation_id": "2115268154125406454",
+        "created_at": "2026-10-28T02:23:22.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T03:23:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115268154125406454"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ioCJs3KS4D",
+              "end": 164,
+              "expanded_url": "https://x.com/LinerFunction/status/2115268154125406454/photo/1",
+              "media_key": "3_2115268135444004864",
+              "start": 141,
+              "url": "https://t.co/ioCJs3KS4D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115268154125406454",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115268135444004864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 4251,
+          "like_count": 71,
+          "quote_count": 2,
+          "reply_count": 11,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "请对阿片保持敬畏....此外纠正一些关于阿片的误区。阿片类药品并不会损害身体，它主要的槽点有两个，一个是恐怖的成瘾性，一个是致命的中毒反应。轻度成瘾可以靠可乐定与非阿片镇痛药，但是中毒成瘾便只能接受美沙酮替代疗法。中毒会带来呼吸抑制，让你直接憋死，所以使用阿片类请随身携带纳洛酮。 https://t.co/ioCJs3KS4D"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2115511292685668453",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3245,
+          "following_count": 260,
+          "like_count": 28129,
+          "listed_count": 6,
+          "media_count": 360,
+          "tweet_count": 3263
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-17T19:34:55.000Z",
+        "description": "生产日期09.10.29🎂可以叫我函子/芳沈☕170cm50kg✨研究药理学以指导他人减害与恢复🍀只承认精神障碍基于生理基础且仅带来躯体症状🎀没有政治立场🍻自杀三次耐杀王💊性压抑走开🎉创伤后应激障碍|伴精神病性症状的重度抑郁症|广泛性焦虑障碍|囤积障碍|惊恐障碍|解离性失忆障碍|回避性厌食障碍|嗜睡障碍",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/inline-functio…",
+                "end": 23,
+                "expanded_url": "https://github.com/inline-function/Sublimation",
+                "start": 0,
+                "url": "https://t.co/h25ZLKfAn3"
+              }
+            ]
+          }
+        },
+        "id": "1747704021341683712",
+        "is_identity_verified": false,
+        "location": "昨天 今天 明天",
+        "most_recent_tweet_id": "2115286040583737666",
+        "name": "☕琳妮儿芳沈🍀LinearFunction",
+        "pinned_tweet_id": "2107852039086850390",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1747704021341683712/1770232017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111273421946404864/mL-dxeoE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 105,
+          "following_count": 72,
+          "like_count": 98,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 522
+        },
+        "url": "https://t.co/h25ZLKfAn3",
+        "username": "LinerFunction",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2122976173261009293",
+    "created_at": "2026-11-19T08:26:33.000Z",
+    "display_text_range": [
+      17,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T09:26:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123332083863150689"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2038683948985810944",
+          "start": 0,
+          "username": "ln6943369764820"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123332083863150689",
+    "in_reply_to_user_id": "2038683948985810944",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122976173261009293",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ln6943369764820 喜欢宝宝发的(*ෆ´ ˘ `ෆ*)♡"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2122976173261009293",
+        "created_at": "2026-11-19T08:26:33.000Z",
+        "display_text_range": [
+          17,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T09:26:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123332083863150689"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2038683948985810944",
+              "start": 0,
+              "username": "ln6943369764820"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123332083863150689",
+        "in_reply_to_user_id": "2038683948985810944",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122976173261009293",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ln6943369764820 喜欢宝宝发的(*ෆ´ ˘ `ෆ*)♡"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2038683948985810944",
+        "conversation_id": "2122976173261009293",
+        "created_at": "2026-11-18T08:52:17.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T09:52:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122976173261009293"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122976173261009293",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1265,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我的敏感程度：\n发了个帖子 → 无人理我 → 火速删帖"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2123332083863150689",
+        "name": "坏猫",
+        "pinned_tweet_id": "2110238515459961309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3773,
+          "following_count": 329,
+          "like_count": 32022,
+          "listed_count": 5,
+          "media_count": 395,
+          "tweet_count": 3689
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-30T18:25:37.000Z",
+        "description": "＝小泛/小渊❤️社畜。推止于推。可爱女孩子找我互fo呀，男生查成分",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/omajubuxo01/gas",
+                "end": 23,
+                "expanded_url": "https://ngl.link/omajubuxo01/gas",
+                "start": 0,
+                "url": "https://t.co/gbKoQ6j4eu"
+              }
+            ]
+          }
+        },
+        "id": "2038683948985810944",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123324584657375311",
+        "name": "泛滥",
+        "pinned_tweet_id": "2120130944678138031",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2038683948985810944/1774930465",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102752071468679168/QVnAwMDp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 180,
+          "following_count": 53,
+          "like_count": 2661,
+          "listed_count": 0,
+          "media_count": 75,
+          "tweet_count": 825
+        },
+        "url": "https://t.co/gbKoQ6j4eu",
+        "username": "ln6943369764820",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

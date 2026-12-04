@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "467659726",
+    "conversation_id": "2108803868415164792",
+    "created_at": "2026-10-10T12:30:59.000Z",
+    "display_text_range": [
+      12,
+      144
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T13:30:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108898085112082730"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1721895937357004800",
+          "start": 0,
+          "username": "Strf_9040C"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108898085112082730",
+    "in_reply_to_user_id": "1721895937357004800",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108803868415164792",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Strf_9040C 经常遇到，不管问什么都重复几句话:\n我只是一个语言模型，不具备这方面的信息或能力，所以恐怕帮不上忙。\n恐怕我帮不上忙，我只是一个语言模型，不能理解或回复你的这个问题。\n我的设计用途只是处理和生成文本，所以没法在这方面帮到你。\n我是一个文本 AI，在这方面爱莫能助。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2556,
+        "media_key": "3_2108803862002102272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUP58IebcAAUjQh.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "467659726",
+        "conversation_id": "2108803868415164792",
+        "created_at": "2026-10-10T12:30:59.000Z",
+        "display_text_range": [
+          12,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T13:30:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108898085112082730"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1721895937357004800",
+              "start": 0,
+              "username": "Strf_9040C"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108898085112082730",
+        "in_reply_to_user_id": "1721895937357004800",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108803868415164792",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Strf_9040C 经常遇到，不管问什么都重复几句话:\n我只是一个语言模型，不具备这方面的信息或能力，所以恐怕帮不上忙。\n恐怕我帮不上忙，我只是一个语言模型，不能理解或回复你的这个问题。\n我的设计用途只是处理和生成文本，所以没法在这方面帮到你。\n我是一个文本 AI，在这方面爱莫能助。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108803862002102272"
+          ]
+        },
+        "author_id": "1721895937357004800",
+        "conversation_id": "2108803868415164792",
+        "created_at": "2026-10-10T06:16:36.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T07:16:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108803868415164792"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WFaJKptLHr",
+              "end": 40,
+              "expanded_url": "https://x.com/Strf_9040C/status/2108803868415164792/photo/1",
+              "media_key": "3_2108803862002102272",
+              "start": 17,
+              "url": "https://t.co/WFaJKptLHr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108803868415164792",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108803862002102272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 21,
+          "impression_count": 66056,
+          "like_count": 499,
+          "quote_count": 7,
+          "reply_count": 61,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "终于找到比豆包更低能的 AI 了 https://t.co/WFaJKptLHr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2012-01-18T18:17:48.000Z",
+        "description": "绝世大坏猫🐈‍⬛咬人也咬自己，咬完再挠一爪子🐾别靠太近，我会咬你也可能抱你。——坏猫不讲理，只会哈气",
+        "id": "467659726",
+        "is_identity_verified": false,
+        "location": "距离514米",
+        "most_recent_tweet_id": "2108898085112082730",
+        "name": "坏猫",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/467659726/1762348066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046649877283901440/KYxuEqRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3173,
+          "following_count": 164,
+          "like_count": 22938,
+          "listed_count": 6,
+          "media_count": 348,
+          "tweet_count": 3035
+        },
+        "url": "",
+        "username": "WorstCat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-11-07T14:23:44.000Z",
+        "description": "Strf 9040C：于理想中的深度现代化\nMed：于急诊临床的理性与精神医学的感性之间\nStatus：MtX HRT：2023.08.26（Paused for Calibration）\nBirth：2009.09.04 23:15 (UTC+8) \nBackup：@SPYDER_AIO\n好姐姐：@10Lystra",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 145,
+                "start": 134,
+                "username": "SPYDER_AIO"
+              },
+              {
+                "end": 159,
+                "start": 150,
+                "username": "10Lystra"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "example.com",
+                "end": 23,
+                "expanded_url": "https://example.com/",
+                "start": 0,
+                "url": "https://t.co/Nc0UPvuPcD"
+              }
+            ]
+          }
+        },
+        "id": "1721895937357004800",
+        "is_identity_verified": false,
+        "location": "全真模拟 战区控制 瑞典",
+        "most_recent_tweet_id": "2108836988183027758",
+        "name": "STRIDSFORDON 9040C “№545” 🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721895937357004800/1786049814",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054961637405458435/USJRjPW1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1839,
+          "following_count": 2633,
+          "like_count": 17836,
+          "listed_count": 1,
+          "media_count": 758,
+          "tweet_count": 1281
+        },
+        "url": "https://t.co/Nc0UPvuPcD",
+        "username": "Strf_9040C",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
